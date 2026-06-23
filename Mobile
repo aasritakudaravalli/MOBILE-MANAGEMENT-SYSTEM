@@ -1,0 +1,48 @@
+package oops;
+public class Mobile {
+	private int price;
+	private int RAM;
+	private int ROM;
+public void generateMobile() {
+	System.out.println("Mobile is generated with price="+this.price+","+this.RAM+","+this.ROM);	
+}
+public Mobile(int price,int RAM,int ROM) {
+	if((price>=15000 && price<=20000)&&(RAM>=4 && RAM<=12)&&(ROM>=32 && ROM<=512)) {
+		this.price=price;
+		this.RAM=RAM;
+		this.ROM=ROM;
+	}else {
+		System.out.println("Enter valid details..!");
+	}
+}
+public void setPrice(int price) {
+	if(price>=15000 && price<=20000) {
+		this.price=price;
+	}else {
+		System.out.println("Enter the right price..!");
+	}
+}
+public int getPrice() {
+	return this.price;
+}
+public void setRam(int RAM) {
+	if(RAM>=4 && RAM<=12) {
+		this.RAM=RAM;
+	}else {
+		System.out.println("Enter the right RAM..!");
+	}
+}
+public int getRam() {
+	return this.RAM;
+}
+public void setRom(int ROM) {
+	if(ROM>=32 && ROM<=512) {
+		this.ROM=ROM;  
+	}else {
+		System.out.println("Enter the right ROM..!");
+	}
+}
+public int getRom() {
+	return this.ROM;
+}
+}
