@@ -1,0 +1,16 @@
+package oops;
+public class Samsung {
+	public static void main(String args[]) {
+		Mobile s24=new Mobile(15000,8,64);
+		s24.generateMobile();
+		s24.setPrice(17000);
+		System.out.println(s24.getPrice());
+		Mobile s25=new Mobile(18000,8,32);
+		s25.setRam(12);
+		int RAM=s25.getRam();
+		System.out.println(RAM);
+		s25.generateMobile();
+		Mobile s26=new Mobile(20000,4,128);
+		s26.generateMobile();
+	}
+}
